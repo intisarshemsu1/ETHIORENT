@@ -242,6 +242,7 @@ The EthioRent website follows a simple rental process:
 The following features could be added to make EthioRent a more complete rental management system:
 
 - Database integration.
+- Multi lingual based.
 - Secure user registration and login.
 - Role-based access for tenants, property owners, and administrators.
 - Property image uploading.
