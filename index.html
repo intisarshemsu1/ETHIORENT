@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EthioRent | Find Your Space</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
 
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Ethio<span>Rent</span></a>
+
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            <nav id="main-nav">
+                <a class="active" href="index.html">Home</a>
+                <a href="pages/properties.html">Properties</a>
+                <a href="pages/about.html">About</a>
+                <a href="pages/contact.html">Contact</a>
+                <a href="pages/account.html">Account</a>
+            </nav>
+
+            <a class="btn btn-small" href="pages/account.html">Sign In</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">WELCOME TO ETHIORENT</p>
+                <h1>Find a place<br>that feels like <span>home.</span></h1>
+                <p class="hero-text">
+                    Discover houses, apartments and commercial spaces across Ethiopia.
+                </p>
+                <a class="btn" href="pages/properties.html">Explore Properties</a>
+            </div>
+        </section>
+
+        <section class="container search-panel">
+            <h2>Find your perfect property</h2>
+
+            <form id="home-search" class="search-form">
+                <input id="home-location" type="search" placeholder="Enter city or location">
+
+                <select id="home-type">
+                    <option value="">All property types</option>
+                    <option>House</option>
+                    <option>Apartment</option>
+                    <option>Commercial</option>
+                </select>
+
+                <button class="btn" type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="container section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE LISTINGS</p>
+                    <h2>Featured properties</h2>
+                </div>
+
+                <a href="pages/properties.html" class="text-link">View all properties →</a>
+            </div>
+
+            <div id="featured-properties" class="property-grid"></div>
+        </section>
+
+        <section class="how-section">
+            <div class="container section">
+                <p class="eyebrow">SIMPLE AND EASY</p>
+                <h2>How EthioRent works</h2>
+
+                <div class="three-grid">
+                    <article class="info-card">
+                        <span class="number">01</span>
+                        <h3>Search</h3>
+                        <p>Choose a location and the type of property you need.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="number">02</span>
+                        <h3>Explore</h3>
+                        <p>Compare property photos, prices and details.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="number">03</span>
+                        <h3>Request</h3>
+                        <p>Send a rental request to the property owner.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a class="logo footer-logo" href="index.html">Ethio<span>Rent</span></a>
+            <p>Making property rental easier across Ethiopia.</p>
+            <p>© 2026 EthioRent. Student project demonstration.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
