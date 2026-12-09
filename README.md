@@ -1,23 +1,25 @@
 # EthioRent – House Rental Management System
 
 ## 1. Introduction
-EthioRent is a web-based House Rental Management System designed to make it easier for people to find and manage rental properties in Ethiopia.The system provides a platform where tenants can view available houses, apartments, and commercial spaces. Property owners can add their properties and manage their listings, while administrators can view property information and rental requests.The website uses a simple and user-friendly design with Ethiopian-inspired colors, including green, gold, and cream.EthioRent is developed as a front-end web development project using HTML, CSS, JavaScript, Git, and GitHub.
+
+EthioRent is a web-based House Rental Management System designed to make finding rental properties easier in Ethiopia. The website allows visitors to explore houses, apartments, and commercial properties, view property details, and submit rental requests.Property owners can add and display their available properties, while administrators can monitor property listings and rental request information through the Admin Dashboard.EthioRent uses an Ethiopian-inspired design with green, gold, and cream colors. It is developed as a front-end web development project using HTML5, CSS3, and JavaScript.
 
 ## 2. Project Objectives
 
 The main objectives of EthioRent are:
 
 - To make searching for rental properties easier.
-- To allow tenants to view property details and prices.
-- To help property owners display their available properties.
-- To allow tenants to submit rental requests.
-- To provide an administration dashboard for managing property information and rental requests.
+- To provide clear information about properties and rental prices.
+- To allow property owners to publish their available properties.
+- To enable visitors to submit rental requests.
+- To provide dashboards for property owners and administrators.
+- To create a simple and responsive rental website.
 
 ## 3. Main Features
 
 ### 3.1 Home Page
 
-The home page introduces the EthioRent system and provides navigation to the main sections of the website.
+The Home Page introduces the EthioRent website and provides access to its main sections.
 
 It includes:
 - Website introduction and welcome section.
@@ -28,22 +30,21 @@ It includes:
 
 ### 3.2 Properties Page
 
-The properties page displays available rental properties.
+The Properties Page displays available rental properties.
 
 Users can:
-- View houses, apartments, and commercial properties.
+- Browse houses, apartments, and commercial properties.
 - Search properties by location.
 - Filter properties by type.
 - Filter properties by maximum monthly price.
-- Open a property to view more details.
+- Open individual properties to view their details.
 
 ### 3.3 Property Details Page
 
-This page displays detailed information about a selected property.
+The Property Details Page provides information about a selected property.
 
 It includes:
-- Property title.
-- Property image.
+- Property title and image.
 - Property type.
 - Location.
 - Monthly rental price.
@@ -53,18 +54,18 @@ It includes:
 
 ### 3.4 Rental Requests Page
 
-Tenants can submit rental requests from the property details page.
+The Rental Requests Page displays rental requests submitted by visitors.
 
-The requests page displays:
+It shows:
 - Property name.
 - Property location.
 - Request status.
 
 ### 3.5 Owner Dashboard
 
-The owner dashboard allows property owners to add new rental properties.
+The Owner Dashboard allows property owners to add new rental properties.
 
-Owners can enter:
+Property owners can enter:
 - Property title.
 - Property type.
 - Location.
@@ -73,11 +74,11 @@ Owners can enter:
 - Number of bathrooms.
 - Property description.
 
-After submitting the form, the property information is saved and displayed in the property listings.
+After submitting the form, the property information is saved in browser LocalStorage and displayed in the property listings.
 
 ### 3.6 Admin Dashboard
 
-The admin dashboard provides an overview of property information and rental requests.
+The Admin Dashboard provides an overview of property listings and rental requests.
 
 It displays:
 - Total number of properties.
@@ -90,23 +91,66 @@ It displays:
 
 ### 3.7 About Page
 
-The About page explains the purpose of EthioRent and introduces the different users of the system, including tenants, property owners, and administrators.
+The About Page explains the purpose of EthioRent and introduces the three main actors of the system: tenants, property owners, and administrators.
 
 ### 3.8 Contact Page
 
-The Contact page provides a form where visitors can enter their name, email address, subject, and message.
+The Contact Page provides a form where visitors can enter their name, email address, subject, and message.The form demonstrates how visitors can provide contact information. It does not send messages to a real email or server.
 
 ### 3.9 Account Page
 
-The Account page contains login and registration forms.
-Users can switch between the two forms.
+The Account Page provides login and registration forms. Users can switch between the two forms.The current account page is a front-end demonstration and does not provide real user authentication.
 
-## 4. Technologies Used
+## 4. Actors and Their Responsibilities
+
+EthioRent has three main actors. Each actor has a different responsibility in the rental process.
+
+### 4.1 Tenant (Property Seeker)
+
+**Main responsibility:** Search for rental properties and submit rental requests.
+
+Activities:
+1. Opens the EthioRent website.
+2. Visits the Properties Page.
+3. Searches for properties by location, type, or price.
+4. Views property details.
+5. Submits a rental request.
+6. Views submitted requests on the Rental Requests Page.
+
+### 4.2 Property Owner
+
+**Main responsibility:** Add and display available rental properties.
+
+Activities:
+1. Opens the Owner Dashboard.
+2. Enters the property information.
+3. Submits the property form.
+4. The property information is saved in browser LocalStorage.
+5. The new property appears in the property listings.
+
+### 4.3 Administrator
+
+**Main responsibility:** Monitor property listings and rental request information.
+
+Activities:
+1. Opens the Admin Dashboard.
+2. Views the total number of properties.
+3. Views the total number of rental requests.
+4. Checks property names, types, locations, and prices.
+5. Views the rental request information displayed on the dashboard.
+
+### Other Participants
+
+Sales staff may participate in the real-world rental process. However, they are not separate actors in the current website because the system does not provide a dedicated sales staff account or dashboard.
+
+## 5. Technologies Used
 
 ### HTML5
+
 HTML5 is used to create the structure and content of the website, including headings, forms, navigation menus, buttons, images, and tables.
 
 ### CSS3
+
 CSS3 is used to design and style the website.
 
 It controls:
@@ -118,24 +162,35 @@ It controls:
 - Responsive layouts.
 
 ### JavaScript
+
 JavaScript is used to make the website interactive.
 
 It handles:
 - Property searching and filtering.
 - Displaying property information.
-- Sending rental requests.
+- Submitting rental requests.
 - Adding new properties.
 - Updating dashboard information.
 - Switching between login and registration forms.
 - Mobile navigation menu.
 
+### Browser LocalStorage
+
+LocalStorage is used to save property listings and rental requests in the browser. The information is stored locally and is not shared between different users or devices.
+
+### Git
+
+Git is used for version control and tracking changes made during project development.
+
 ### GitHub
-GitHub is used to store and manage the project repository online. It also makes it easier to share the project and collaborate with others.
+
+GitHub is used to store, manage, and share the EthioRent project repository online.
 
 ### Grammarly
-Grammarly is used to check spelling, correct grammar, and improve the wording of the project documentation, especially the README.md file.
 
-## 5. Project Folder Structure
+Grammarly is used to check spelling, correct grammar, and improve the wording of the project documentation.
+
+## 6. Project Folder Structure
 
 The project is organized into the following folders and files:
 
@@ -149,10 +204,7 @@ EthioRent/
 │   └── README.md
 │
 ├── image/
-│   ├── hero.jpg
-│   ├── house.jpg
-│   ├── apartment.jpg
-│   └── commercial.jpg
+│   └── Property images
 │
 ├── js/
 │   └── script.js
@@ -171,66 +223,38 @@ EthioRent/
 └── README.md
 ```
 
-## 6. How the System Works
+## 7. How the System Works
 
-The EthioRent system involves three main types of users:
+The EthioRent website follows a simple rental process:
 
-### Tenant
-
-1. Opens the website.
-2. Visits the Properties page.
-3. Searches for a property by location, type, or price.
-4. Opens the property details.
-5. Sends a rental request.
-6. Views the submitted request on the Requests page.
-
-### Administrator
-
-1. Opens the Admin Dashboard.
-2. Views the total number of properties.
-3. Views the total number of rental requests.
-4. Checks the available property information.
-5. Reviews and accepts rental requests.
-6. Coordinates with the property owner and arranges a suitable appointment for the tenant, property owner, and sales staff.
-7. Helps coordinate the paperwork and rental process.
-8. Receives a commission from the rental transaction.
-
-### Property Owner
-
-1. Opens the Owner Dashboard.
-2. Enters the property information.
-3. Submits the property form.
-4. The property information is saved.
-5. The new property appears in the property listings.
-6. When a rental request is received, the owner confirms the property's availability with the administrator.
-7. The owner coordinates with the administrator to arrange a meeting date and location with the sales staff.
-8. The owner participates in the necessary paperwork to complete the rental process.
-
-## 7. Advantages of the System
-
-- Simple and user-friendly interface.
-- Easy property searching and filtering.
-- Clear property information.
-- Separate sections for tenants, owners, and administrators.
-- Responsive website design.
-- Organized project structure.
+1. A visitor opens the Home Page.
+2. The visitor searches for a property by location or type.
+3. The visitor browses the available properties.
+4. The visitor selects a property and views its details.
+5. The visitor submits a rental request.
+6. The request is saved in browser LocalStorage.
+7. The submitted request appears on the Rental Requests Page.
+8. A property owner can add new properties through the Owner Dashboard.
+9. The administrator can view property listings and rental request information through the Admin Dashboard.
 
 ## 8. Future Improvements
 
-In the future, the system could be improved by adding:
+The following features could be added to make EthioRent a more complete rental management system:
 
 - Database integration.
+- Secure user registration and login.
+- Role-based access for tenants, property owners, and administrators.
 - Property image uploading.
-- Real-time communication between tenants, property owners, and EthioRent management staff.
+- Rental request approval and rejection.
+- Appointment scheduling between tenants and property owners.
+- Property availability confirmation.
+- Communication between tenants, owners, and administrators.
 - Online rental payments.
-- Online document processing and paperwork.
+- Online document processing.
 - Google Maps integration.
-- Property availability status.
-- Advanced property searching.
+- Email, Telegram, or SMS notifications.
 - Secure administrator controls.
-- Email notifications for rental requests.
-- Telegram or SMS notifications for rental requests.
 
 ## 9. Conclusion
 
-EthioRent is a web-based House Rental Management System developed to demonstrate how web technologies can be used to improve the property rental process.The project provides different sections for tenants, property owners, and administrators. It allows users to search for properties, view property details, submit rental requests, and manage property listings.Through this project, HTML5, CSS3, JavaScript, and GitHub are used to develop and manage an interactive and responsive website.EthioRent demonstrates the basic concepts of web development and provides a foundation for developing a more complete rental management system in the future.
+EthioRent is a front-end House Rental Management System developed to demonstrate how web technologies can improve the property rental process in Ethiopia.The website provides property browsing, searching and filtering, property details, rental request submission, an Owner Dashboard, and an Admin Dashboard.Through this project, HTML5, CSS3, JavaScript, LocalStorage, Git, and GitHub are used to develop and manage an interactive and responsive website.EthioRent provides a foundation for developing a more complete rental management system with database integration, secure user accounts, and advanced rental management features in the future.
